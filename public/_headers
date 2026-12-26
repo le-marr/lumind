@@ -1,0 +1,3 @@
+# Без этого игра (https://localhost внутри приложения) не прочитает JSON.
+/*
+  Access-Control-Allow-Origin: *

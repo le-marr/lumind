@@ -1,0 +1,10 @@
+{
+  // Статический сайт без своего кода: публикуется только public/.
+  "name": "lumind",
+  "compatibility_date": "2026-12-25",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  },
+  "routes": [{ "pattern": "lumindstudio.com", "custom_domain": true }]
+}
